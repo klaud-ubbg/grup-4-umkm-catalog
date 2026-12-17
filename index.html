@@ -1,32 +1,91 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>G4 UMKM Aceh Catalog</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kue Seupet - Grup 4</title>
 <style>
-body{font-family:Arial;background:#fff8ee;margin:0;padding:20px}
-h1{color:#7a3b00}
-.card{background:white;border-radius:15px;padding:15px;max-width:350px;box-shadow:0 2px 10px #ddd}
-.card img{width:100%;border-radius:12px}
-.price{color:#d35400;font-weight:bold;font-size:20px}
-button{background:#7a3b00;color:white;border:0;padding:10px 15px;border-radius:8px}
-input{padding:10px;width:90%;border-radius:8px;border:1px solid #ccc}
+* { margin:0; padding:0; box-sizing:border-box; font-family: sans-serif; }
+body { overflow-x:hidden; }
+section {
+  height:100vh;
+  scroll-snap-align:start;
+  position:relative;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  background-size:cover;
+  background-position:center;
+}
+html { scroll-snap-type:y mandatory; scroll-behavior:smooth; }
+.overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0) 55%);
+}
+.card {
+  position:relative; z-index:2;
+  color:white; text-align:center;
+  padding:30px 20px 40px; width:100%;
+}
+.badge {
+  display:inline-block; background:#FFC107; color:#000;
+  padding:6px 14px; border-radius:20px;
+  font-size:12px; font-weight:bold; margin-bottom:10px;
+}
+h1 { font-size:38px; line-height:1.1; }
+h1 span { color:#FFC107; }
+p { margin:10px 0; font-size:14px; opacity:0.9; }
+.harga { font-size:28px; font-weight:bold; margin:12px 0; }
+.harga small { font-size:14px; text-decoration:line-through; opacity:0.7; }
+.btn {
+  display:block; background:#25D366; color:white;
+  padding:14px; border-radius:30px; text-decoration:none;
+  font-weight:bold; margin-top:15px;
+}
+.geser { margin-top:15px; font-size:12px; opacity:0.8; animation:naik 1.5s infinite; }
+@keyframes naik { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
 </style>
 </head>
 <body>
-<h1>G4 UMKM Aceh Catalog</h1>
-<p>Katalog UMKM Aceh - Gayo coffee, Kerawang, local snacks.</p>
-<input placeholder="Cari produk... contoh: Kue Seupet">
-<br><br>
+
+<!-- 1. KIPAS -->
+<section style="background-image:url('WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg')">
+<div class="overlay"></div>
 <div class="card">
-<img src="WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg" alt="Kue Seupet">
-<h2>Kue Seupet</h2>
-<p>Toko Kue Seupet Aceh</p>
-<p>Kue kering khas Aceh, renyah dan manis. Cocok untuk oleh-oleh.</p>
-<p class="price">Rp 90.000 / 1 kg</p>
-<button>Pesan Sekarang</button>
+<div class="badge">⭐ PALING LARIS</div>
+<h1>Kue Seupet<br><span>Kipas</span></h1>
+<p>Renyah • Manis • Wangi Pandan Asli Aceh</p>
+<div class="harga">Rp 35.000 <small>Rp 45.000</small></div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Kipas">Pesan Sekarang via WhatsApp</a>
+<div class="geser">GESER KE ATAS ^<br>LIHAT BERIKUTNYA</div>
 </div>
-<p style="margin-top:20px">Foto asli akan diganti dari Supabase Storage.</p>
+</section>
+
+<!-- 2. PREMIUM -->
+<section style="background-image:url('WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg')">
+<div class="overlay"></div>
+<div class="card">
+<div class="badge">✨ PREMIUM</div>
+<h1>Kue Seupet<br><span>Premium</span></h1>
+<p>Lebih Tebal • Lebih Renyah • Isi Lebih Banyak</p>
+<div class="harga">Rp 50.000</div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Premium">Pesan Sekarang via WhatsApp</a>
+<div class="geser">GESER KE ATAS ^<br>LIHAT BERIKUTNYA</div>
+</div>
+</section>
+
+<!-- 3. JUMBO -->
+<section style="background-image:url('WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg')">
+<div class="overlay"></div>
+<div class="card">
+<div class="badge">🎁 JUMBO - BUAT HADIAH</div>
+<h1>Kue Seupet<br><span>Jumbo</span></h1>
+<p>Ukuran Besar • Cocok Buat Oleh-oleh & Hampers</p>
+<div class="harga">Rp 85.000</div>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Jumbo">Pesan Sekarang via WhatsApp</a>
+<div class="geser">GESER KE ATAS ^<br>SUDAH HABIS, GESER KE BAWAH</div>
+</div>
+</section>
+
 </body>
 </html>
