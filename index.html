@@ -6,17 +6,18 @@
 <title>Kue Seupet - Grup 4</title>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; }
-body { overflow-x:hidden; }
 html { scroll-snap-type:y mandatory; scroll-behavior:smooth; }
 section {
-  height:100vh;
+  height:100vh; height:100svh;
   scroll-snap-align:start;
   position:relative;
-  display:flex;
-  align-items:flex-end;
-  justify-content:center;
-  background-size:cover;
-  background-position:center;
+  display:flex; align-items:flex-end; justify-content:center;
+  overflow:hidden; background:#000;
+}
+section img.foto {
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:cover;
 }
 .overlay {
   position:absolute; inset:0;
@@ -47,7 +48,8 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 </head>
 <body>
 
-<section style="background-image:url('WhatsApp%20Image%202026-12-17%20at%2022.36.56.jpg')">
+<section>
+<img class="foto" src="WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg">
 <div class="overlay"></div>
 <div class="card">
 <div class="badge">⭐ PALING LARIS</div>
@@ -59,7 +61,8 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 </div>
 </section>
 
-<section style="background-image:url('WhatsApp%20Image%202026-12-17%20at%2022.36.56.jpg')">
+<section>
+<img class="foto" src="WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg">
 <div class="overlay"></div>
 <div class="card">
 <div class="badge">✨ PREMIUM</div>
@@ -71,7 +74,8 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 </div>
 </section>
 
-<section style="background-image:url(WhatsApp%20Image%202026-12-17%20at%2022.31.44%20%281%29.jpg')">
+<section>
+<img class="foto" src="WhatsApp%20Image%202026-12-15%20at%2020.42.55.jpeg">
 <div class="overlay"></div>
 <div class="card">
 <div class="badge">🎁 JUMBO - BUAT HADIAH</div>
@@ -79,10 +83,9 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 <p>Ukuran Besar • Cocok Buat Oleh-oleh & Hampers</p>
 <div class="harga">Rp 85.000</div>
 <a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Jumbo">Pesan Sekarang via WhatsApp</a>
-<div class="geser">GESER KE ATAS ^<br>SUDAH HABIS</div>
+<div class="geser">SUDAH HABIS</div>
 </div>
 </section>
 
 </body>
 </html>
-  
