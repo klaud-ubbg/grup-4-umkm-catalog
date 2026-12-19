@@ -6,34 +6,22 @@
 <title>Kue Seupet - Grup 4</title>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; }
-html { scroll-snap-type:y mandatory; scroll-behavior:smooth; }
-section {
-  height:100vh; height:100svh;
-  scroll-snap-align:start;
-  position:relative;
-  display:flex; align-items:flex-end; justify-content:center;
-  overflow:hidden; background:#000;
-}
+body { background:#111; }
+section { background:#000; margin-bottom:8px; }
 section img.foto {
-  position:absolute; inset:0;
-  width:100%; height:100%;
-  object-fit:contain;
-}
-.overlay {
-  position:absolute; inset:0;
-  background:linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0) 55%);
+  width:100%; height:70vh;
+  object-fit:cover; display:block;
 }
 .card {
-  position:relative; z-index:2;
   color:white; text-align:center;
-  padding:30px 20px 40px; width:100%;
+  padding:25px 20px 35px;
 }
 .badge {
   display:inline-block; background:#FFC107; color:#000;
   padding:6px 14px; border-radius:20px;
   font-size:12px; font-weight:bold; margin-bottom:10px;
 }
-h1 { font-size:38px; line-height:1.1; }
+h1 { font-size:36px; line-height:1.1; }
 h1 span { color:#FFC107; }
 p { margin:10px 0; font-size:14px; opacity:0.9; }
 .harga { font-size:28px; font-weight:bold; margin:12px 0; }
@@ -41,7 +29,7 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 .btn {
   display:block; background:#25D366; color:white;
   padding:14px; border-radius:30px; text-decoration:none;
-  font-weight:bold; margin-top:15px;
+  font-weight:bold; margin-top:15px; max-width:400px; margin-left:auto; margin-right:auto;
 }
 .geser { margin-top:15px; font-size:12px; opacity:0.8; }
 </style>
@@ -49,37 +37,34 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 <body>
 
 <section>
-<img class="foto" src="WhatsApp%20Image%202026-12-17%20at%2020.30.18%20(1).jpeg">
-<div class="overlay"></div>
+<img class="foto" src="WhatsApp%20Image%202026-12-17%20at%2022.31.44%20(1).jpg">
 <div class="card">
 <div class="badge">⭐ PALING LARIS</div>
-<h1>Kue Seupet<br><span>Kipas</span></h1>
+<h1>Kue Seupet <span>Kipas</span></h1>
 <p>Renyah • Manis • Wangi Pandan Asli Aceh</p>
 <div class="harga">Rp 30.000 <small>Rp 45.000</small></div>
 <a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Kipas">Pesan Sekarang via WhatsApp</a>
-<div class="geser">GESER KE ATAS ^<br>LIHAT BERIKUTNYA</div>
+<div class="geser">SCROLL KE BAWAH LIHAT BERIKUTNYA</div>
 </div>
 </section>
 
 <section>
-<img class="foto" src="WhatsApp%20Image%202026-12-17%20at%2022.31.44%20(1).jpg">
-<div class="overlay"></div>
+<img class="foto" src="WhatsApp%20Image%202026-12-17%20at%2020.30.18%20(1).jpeg">
 <div class="card">
 <div class="badge">✨ PREMIUM</div>
-<h1>Kue Seupet<br><span>Premium</span></h1>
+<h1>Kue Seupet <span>Premium</span></h1>
 <p>Lebih Tebal • Lebih Renyah • Isi Lebih Banyak</p>
 <div class="harga">Rp 50.000</div>
 <a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Premium">Pesan Sekarang via WhatsApp</a>
-<div class="geser">GESER KE ATAS ^<br>LIHAT BERIKUTNYA</div>
+<div class="geser">SCROLL KE BAWAH LIHAT BERIKUTNYA</div>
 </div>
 </section>
 
 <section>
-<img class="foto" src="WhatsApp%20Image%202026-12-17%20at%2020.30.18%20(2).jpeg">
-<div class="overlay"></div>
+<img class="foto" src="WhatsApp%20Image%202026-12-17%20at%2020.30.18.jpeg">
 <div class="card">
 <div class="badge">🎁 JUMBO - BUAT HADIAH</div>
-<h1>Kue Seupet<br><span>Jumbo</span></h1>
+<h1>Kue Seupet <span>Jumbo</span></h1>
 <p>Ukuran Besar • Cocok Buat Oleh-oleh & Hampers</p>
 <div class="harga">Rp 85.000</div>
 <a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Jumbo">Pesan Sekarang via WhatsApp</a>
