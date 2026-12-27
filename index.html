@@ -50,9 +50,18 @@ p { margin:10px 0; font-size:14px; opacity:0.9; }
 <h1>Kue Seupet <span>Jumbo</span></h1>
 <p>Ukuran Besar • Cocok Buat Oleh-oleh & Hampers</p>
 <div class="harga">Rp 85.000</div>
+  <p>Stok: Tersedia</p>
+<button onclick="tambah()">+ Tambah</button>
 <a class="btn" href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Kue%20Seupet%20Jumbo">Pesan Sekarang via WhatsApp</a>
 </div>
 </section>
-
+<script>
+let jumlah = 0;
+function tambah() {
+  jumlah = jumlah + 1;
+  alert("Ditambahkan! Total di keranjang: " + jumlah);
+}
+</script>
 </body>
+  
 </html>
